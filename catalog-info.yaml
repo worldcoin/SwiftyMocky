@@ -10,5 +10,5 @@
   - "code-lang:swift"
 "spec":
   "lifecycle": "production"
-  "owner": "ios"
+  "owner": "world-id-app"
   "type": "service"
